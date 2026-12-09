@@ -4,7 +4,7 @@
 // ==================================
 
 // GANTI DENGAN NOMOR WHATSAPP TOKO
-const WHATSAPP_NUMBER = "6282363492037";
+const WHATSAPP_NUMBER = "6282285209914";
 
 // Pesan pemesanan produk
 function order(productName) {
