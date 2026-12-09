@@ -1,0 +1,45 @@
+
+// ==================================
+// ZEROSTORE - MAIN JAVASCRIPT
+// ==================================
+
+// GANTI DENGAN NOMOR WHATSAPP TOKO
+const WHATSAPP_NUMBER = "6282363492037";
+
+// Pesan pemesanan produk
+function order(productName) {
+  const message = `Halo ZEROSTORE! Saya tertarik memesan: ${productName}. Mohon informasi lebih lanjut.`;
+
+  openWhatsApp(message);
+}
+
+// Hubungi toko
+function contactUs() {
+  const message = "Halo ZEROSTORE! Saya ingin bertanya tentang jasa dan produk yang tersedia.";
+
+  openWhatsApp(message);
+}
+
+// Sistem WhatsApp
+function openWhatsApp(message) {
+  if (!/^62\d{8,15}$/.test(WHATSAPP_NUMBER)) {
+    alert("Nomor WhatsApp toko belum diatur. Silakan hubungi admin.");
+    return;
+  }
+
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+  window.open(url, "_blank", "noopener,noreferrer");
+}
+
+// Animasi saat halaman dibuka
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("ZEROSTORE berhasil dijalankan!");
+
+  // Tahun otomatis pada footer
+  const footer = document.querySelector("footer p");
+
+  if (footer) {
+    footer.textContent = `© ${new Date().getFullYear()} ZEROSTORE. All rights reserved.`;
+  }
+});
