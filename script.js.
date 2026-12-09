@@ -2,14 +2,15 @@
 const WHATSAPP_NUMBER = "6282285209914";
 
 function openWhatsApp(message) {
-  const url = "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(message);
+  const url = "https://api.whatsapp.com/send?phone=" +
+    WHATSAPP_NUMBER +
+    "&text=" + encodeURIComponent(message);
 
-  window.open(url, "_blank");
+  window.location.assign(url);
 }
 
 function contactUs() {
-  openWhatsApp("Halo ZEROSTORE! Saya ingin bertanya tentang layanan.");
+  openWhatsApp("Halo ZEROSTORE! Saya ingin bertanya.");
 }
 
 function order(product) {
