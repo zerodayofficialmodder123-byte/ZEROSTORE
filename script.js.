@@ -43,3 +43,12 @@ document.addEventListener("DOMContentLoaded", () => {
     footer.textContent = `© ${new Date().getFullYear()} ZEROSTORE. All rights reserved.`;
   }
 });
+function contactUs() {
+  window.location.href =
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo ZEROSTORE, saya ingin bertanya.")}`;
+}
+
+function order(product) {
+  window.location.href =
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo ZEROSTORE, saya ingin order " + product)}`;
+}
